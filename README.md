@@ -88,3 +88,6 @@ From `kali_linux`, three tests were run[cite: 1]:
 ## 10. Conclusion
 
 This lab set up a three-legged pfSense firewall in VirtualBox: a WAN leg on a VirtualBox NAT Network for internet access, a trusted LAN leg (Internal Network "intnet") for administration, and an untrusted GUEST leg (Internal Network "guest") for an isolated client[cite: 1]. Automatic outbound NAT gave both internal networks internet access, while explicit firewall rules on the GUEST interface restricted guest traffic to DNS and general internet access only — blocking access to the pfSense management interface and to devices on the LAN[cite: 1]. Ping tests from both the admin (Linux Mint) and guest (Kali) machines confirmed the rules behaved as intended[cite: 1].
+
+# DOWNLOAD THE DOCX FILE FOR FULL REPORT WITH IMAGES.
+   pfsense_lab_report.docx
